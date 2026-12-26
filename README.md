@@ -29,6 +29,8 @@ Links marked **PSA PreProd** come from PSA's software-update staging tree and ca
 package as the release; they are named after the update ID, so the version is given in the
 Archive column.
 
+Dates are the signing certificate validity, checked 2026-12-25 · ✅ signature verifies and certificate is current · ❌ see Reason.
+
 ### WAVE1
 
 | Archive | Update ID | Download | Signature valid from | Valid to | Valid? | Reason |
@@ -52,7 +54,6 @@ Archive column.
 | `PSA_ovip-int-firmware-version_21-08-87-32_NAC-r1_NAC_EUR_WAVE2.tar` | `001315031613548831` | [CloudFront](https://ds4emloty3shq.cloudfront.net/CONTINENTAL/NAC_EU/ovip-int-firmware-version/PSA_ovip-int-firmware-version_21-08-87-32_NAC-r1_NAC_EUR_WAVE2.tar) | 2025-11-18 | 2028-11-18 | ❌ | signature does not match the file |
 | `21.08.87.32_NAC-r0` | `001315031612436595` | [PSA PreProd](https://majestic-web.mpsa.com/nas/eu/mjb00/PSA/mjbsu/MJBSU_ovip-int-firmware-version_001315031612436595.tar) | 2019-11-13 | 2022-11-13 | ❌ | certificate expired |
 | `PSA_ovip-int-firmware-version_21-08-84-12_NAC-r0_NAC_EUR_WAVE2.tar` | `001315031601451350` | [PSA](https://majestic-web.mpsa.com/nas/eu/mjb00/NAC_EU/ovip-int-firmware-version/PSA_ovip-int-firmware-version_21-08-84-12_NAC-r0_NAC_EUR_WAVE2.tar) | 2019-11-13 | 2022-11-13 | ❌ | certificate expired |
-| `21.08.84.12_NAC-r0` | `001315031601451350` | [PSA PreProd](https://majestic-web.mpsa.com/nas/eu/mjb00/PSA/mjbsu/MJBSU_ovip-int-firmware-version_001315031601451350.tar) | 2019-11-13 | 2022-11-13 | ❌ | certificate expired |
 | `21.08.83.54_NAC-r0` | `001315031600678469` | [PSA PreProd](https://majestic-web.mpsa.com/nas/eu/mjb00/PSA/mjbsu/MJBSU_ovip-int-firmware-version_001315031600678469.tar) | 2019-11-13 | 2022-11-13 | ❌ | certificate expired |
 | `21.08.83.52_NAC-r1` | `001315031600168082` | [PSA PreProd](https://majestic-web.mpsa.com/nas/eu/mjb00/PSA/mjbsu/MJBSU_ovip-int-firmware-version_001315031600168082.tar) | 2019-11-13 | 2022-11-13 | ❌ | certificate expired |
 | `21.08.83.52_NAC-r0` | `001315031596697236` | [PSA PreProd](https://majestic-web.mpsa.com/nas/eu/mjb00/PSA/mjbsu/MJBSU_ovip-int-firmware-version_001315031596697236.tar) | 2019-11-13 | 2022-11-13 | ❌ | certificate expired |
@@ -143,8 +144,8 @@ Archive column.
 
 | Archive | Update ID | Download | Signature valid from | Valid to | Valid? | Reason |
 | - | - | - | - | - | - | - |
-| `67.02.45.12_NAC-r0 *` | `001317651668006860` | [PSA PreProd](https://majestic-web.mpsa.com/nas/eu/mjb00/PSA/mjbsu/MJBSU_ovip-int-firmware-nac-aio-latam_001317651668006860.tar) | 2021-11-03 | 2024-11-03 | ❌ | certificate expired |
-| `67.02.24.22_NAC-r0 *` | `001317651585056779` | [PSA PreProd](https://majestic-web.mpsa.com/nas/eu/mjb00/PSA/mjbsu/MJBSU_ovip-int-firmware-nac-aio-latam_001317651585056779.tar) | 2019-11-13 | 2022-11-13 | ❌ | certificate expired |
+| `67.02.45.12_NAC-r0` | `001317651668006860` | [PSA PreProd](https://majestic-web.mpsa.com/nas/eu/mjb00/PSA/mjbsu/MJBSU_ovip-int-firmware-nac-aio-latam_001317651668006860.tar) | 2021-11-03 | 2024-11-03 | ❌ | certificate expired |
+| `67.02.24.22_NAC-r0` | `001317651585056779` | [PSA PreProd](https://majestic-web.mpsa.com/nas/eu/mjb00/PSA/mjbsu/MJBSU_ovip-int-firmware-nac-aio-latam_001317651585056779.tar) | 2019-11-13 | 2022-11-13 | ❌ | certificate expired |
 | `PSA_ovip-int-firmware-nac-aio-latam_67-02-23-52_NAC-r0_NAC_AIO_LATAM_WAVE1.tar` | `001317651560332812` | [PSA](https://majestic-web.mpsa.com/nas/eu/mjb00/NAC_AIO_LATAM/ovip-int-firmware-nac-aio-latam/PSA_ovip-int-firmware-nac-aio-latam_67-02-23-52_NAC-r0_NAC_AIO_LATAM_WAVE1.tar) | 2019-11-13 | 2022-11-13 | ❌ | certificate expired |
 | `PSA_ovip-int-firmware-nac-aio-latam_67-01-62-52_NAC-r0_NAC_AIO_LATAM_WAVE1.tar` | `001317651547281646` | [PSA](https://majestic-web.mpsa.com/nas/eu/mjb00/NAC_AIO_LATAM/ovip-int-firmware-nac-aio-latam/PSA_ovip-int-firmware-nac-aio-latam_67-01-62-52_NAC-r0_NAC_AIO_LATAM_WAVE1.tar) | 2019-11-13 | 2022-11-13 | ❌ | certificate expired |
 | `PSA_ovip-int-firmware-nac-aio-latam_65-07-68-22_NAC-r0_NAC_AIO_LATAM_WAVE1.tar` | `001317651519295903` | [PSA](https://majestic-web.mpsa.com/nas/eu/mjb00/NAC_AIO_LATAM/ovip-int-firmware-nac-aio-latam/PSA_ovip-int-firmware-nac-aio-latam_65-07-68-22_NAC-r0_NAC_AIO_LATAM_WAVE1.tar) | 2017-11-17 | 2020-11-17 | ❌ | certificate expired |
